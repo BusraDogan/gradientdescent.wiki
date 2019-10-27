@@ -1,4 +1,5 @@
 Welcome to the gradientdescent wiki!
+
 Machine Learning Gradient Descent Algorithm implementing in Octave
 
 Optimizasyon Makine Öğrenmesinin en önemli bölümlerinden biridir ve Gradient Descent en temel optimizasyon algoritmalarındandır.
