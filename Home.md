@@ -4,9 +4,9 @@ Machine Learning Gradient Descent Algorithm implementing in Octave
 
 Optimizasyon Makine Öğrenmesinin en önemli bölümlerinden biridir ve Gradient Descent en temel optimizasyon algoritmalarındandır.
 
-Data Science, Machine Learning, Deep Learning algoritmalarının ardında Calculus matematiği kullanılır. GRadient descent bunu anlamanın en temel yollarından biridir.
+Data Science, Machine Learning, Deep Learning algoritmalarının ardında Calculus matematiği kullanılır. Gradient descent ise bunu anlamanın en temel yollarından biridir.
 
--Data Science, Machine Learning, Deep Learning algorithms are using Calculus math behind them. Gradient descent is an optimization algorithm and to understand this math logic, it is one of the easiest way! 
+(-Data Science, Machine Learning, Deep Learning algorithms are using Calculus math behind them. Gradient descent is an optimization algorithm and to understand this math logic, it is one of the easiest way! )
 
 Amaç:Hipotezi iyileştimek için kullanılması daha iyi olan teta değerini bularak en düşük maliyeti (tahminlemede hata miktarını - Error in prediction) hesaplamak.
 
